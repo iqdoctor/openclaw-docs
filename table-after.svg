@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="672" height="531" viewBox="0 0 672 531" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+<rect width="672" height="531" fill="#131415"/>
+<text x="0" y="24.8" font-size="12" font-weight="600" fill="#a9adb2" textLength="49" lengthAdjust="spacingAndGlyphs">Property</text>
+<text x="126" y="24.8" font-size="12" font-weight="600" fill="#a9adb2" textLength="59" lengthAdjust="spacingAndGlyphs">OpenClaw</text>
+<text x="362" y="24.8" font-size="12" font-weight="600" fill="#a9adb2" textLength="89" lengthAdjust="spacingAndGlyphs">Hermes Agent (</text>
+<rect x="362" y="31.8" width="77" height="17" rx="4" fill="#26272c"/>
+<text x="367" y="42.8" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#e6e7ea" textLength="67" lengthAdjust="spacingAndGlyphs">6defe7eb6c</text>
+<text x="443" y="42.8" font-size="12" font-weight="600" fill="#a9adb2">)</text>
+<line x1="0" y1="32" x2="672" y2="32" stroke="#26282b" stroke-width="1"/>
+<text x="0" y="58.7" font-size="14" font-weight="600" fill="#f2f3f4" textLength="34" lengthAdjust="spacingAndGlyphs">Trust</text>
+<text x="0" y="81.1" font-size="14" font-weight="600" fill="#f2f3f4" textLength="64" lengthAdjust="spacingAndGlyphs">boundary</text>
+<text x="126" y="58.7" font-size="14" font-weight="400" fill="#d8dadc" textLength="163" lengthAdjust="spacingAndGlyphs">Gateway-owned authority;</text>
+<text x="126" y="81.1" font-size="14" font-weight="400" fill="#d8dadc" textLength="181" lengthAdjust="spacingAndGlyphs">configured sandbox, node, or</text>
+<text x="126" y="103.5" font-size="14" font-weight="400" fill="#d8dadc" textLength="148" lengthAdjust="spacingAndGlyphs">cloud-worker execution;</text>
+<text x="126" y="125.9" font-size="14" font-weight="400" fill="#d8dadc" textLength="155" lengthAdjust="spacingAndGlyphs">sandboxing off by default</text>
+<text x="362" y="58.7" font-size="14" font-weight="400" fill="#d8dadc" textLength="285" lengthAdjust="spacingAndGlyphs">Parent-owned tool dispatch; terminal, file, and</text>
+<text x="362" y="81.1" font-size="14" font-weight="400" fill="#d8dadc" textLength="309" lengthAdjust="spacingAndGlyphs">generated-Python work can use remote backends</text>
+<line x1="0" y1="151" x2="672" y2="151" stroke="#26282b" stroke-width="1"/>
+<text x="0" y="177.7" font-size="14" font-weight="600" fill="#f2f3f4" textLength="74" lengthAdjust="spacingAndGlyphs">Policy gate</text>
+<text x="126" y="177.7" font-size="14" font-weight="400" fill="#d8dadc" textLength="194" lengthAdjust="spacingAndGlyphs">Structural tool policy and denial</text>
+<text x="126" y="200.1" font-size="14" font-weight="400" fill="#d8dadc" textLength="164" lengthAdjust="spacingAndGlyphs">enforced by code; optional</text>
+<text x="126" y="222.5" font-size="14" font-weight="400" fill="#d8dadc" textLength="166" lengthAdjust="spacingAndGlyphs">review and approval layers</text>
+<text x="362" y="177.7" font-size="14" font-weight="400" fill="#d8dadc" textLength="266" lengthAdjust="spacingAndGlyphs">Smart review of flagged commands behind</text>
+<text x="362" y="200.1" font-size="14" font-weight="400" fill="#d8dadc" textLength="276" lengthAdjust="spacingAndGlyphs">hardline/configured denials on host-reaching</text>
+<text x="362" y="222.5" font-size="14" font-weight="400" fill="#d8dadc" textLength="268" lengthAdjust="spacingAndGlyphs">backends; cron and one-shot defaults deny</text>
+<text x="362" y="244.9" font-size="14" font-weight="400" fill="#d8dadc" textLength="287" lengthAdjust="spacingAndGlyphs">flagged commands, other headless paths may</text>
+<text x="362" y="267.3" font-size="14" font-weight="400" fill="#d8dadc" textLength="83" lengthAdjust="spacingAndGlyphs">auto-approve</text>
+<line x1="0" y1="292" x2="672" y2="292" stroke="#26282b" stroke-width="1"/>
+<text x="0" y="318.7" font-size="14" font-weight="600" fill="#f2f3f4" textLength="47" lengthAdjust="spacingAndGlyphs">Vendor</text>
+<text x="0" y="341.1" font-size="14" font-weight="600" fill="#f2f3f4" textLength="69" lengthAdjust="spacingAndGlyphs">harnesses</text>
+<text x="126" y="318.7" font-size="14" font-weight="400" fill="#d8dadc" textLength="198" lengthAdjust="spacingAndGlyphs">Codex app-server, Copilot SDK,</text>
+<text x="126" y="341.1" font-size="14" font-weight="400" fill="#d8dadc" textLength="167" lengthAdjust="spacingAndGlyphs">Claude Code CLI as native</text>
+<text x="126" y="363.5" font-size="14" font-weight="400" fill="#d8dadc" textLength="54" lengthAdjust="spacingAndGlyphs">runtimes</text>
+<text x="362" y="318.7" font-size="14" font-weight="400" fill="#d8dadc" textLength="285" lengthAdjust="spacingAndGlyphs">Opt-in Codex loop with steering and a curated</text>
+<text x="362" y="341.1" font-size="14" font-weight="400" fill="#d8dadc" textLength="288" lengthAdjust="spacingAndGlyphs">MCP tool bridge; text-only turn input, no native</text>
+<text x="362" y="363.5" font-size="14" font-weight="400" fill="#d8dadc" textLength="259" lengthAdjust="spacingAndGlyphs">resume after restart; Copilot API and ACP</text>
+<text x="362" y="385.9" font-size="14" font-weight="400" fill="#d8dadc" textLength="55" lengthAdjust="spacingAndGlyphs">adapters</text>
+<line x1="0" y1="411" x2="672" y2="411" stroke="#26282b" stroke-width="1"/>
+<text x="0" y="437.7" font-size="14" font-weight="600" fill="#f2f3f4" textLength="35" lengthAdjust="spacingAndGlyphs">Code</text>
+<text x="0" y="460.1" font-size="14" font-weight="600" fill="#f2f3f4" textLength="65" lengthAdjust="spacingAndGlyphs">execution</text>
+<text x="126" y="437.7" font-size="14" font-weight="400" fill="#d8dadc" textLength="170" lengthAdjust="spacingAndGlyphs">JavaScript Code Mode with</text>
+<text x="126" y="460.1" font-size="14" font-weight="400" fill="#d8dadc" textLength="174" lengthAdjust="spacingAndGlyphs">Node or QuickJS, typed tool</text>
+<text x="126" y="482.5" font-size="14" font-weight="400" fill="#d8dadc" textLength="163" lengthAdjust="spacingAndGlyphs">documentation, and policy</text>
+<text x="126" y="504.9" font-size="14" font-weight="400" fill="#d8dadc" textLength="160" lengthAdjust="spacingAndGlyphs">checked on host tool calls</text>
+<text x="362" y="437.7" font-size="14" font-weight="400" fill="#d8dadc" textLength="275" lengthAdjust="spacingAndGlyphs">Python in a local child or configured terminal</text>
+<text x="362" y="460.1" font-size="14" font-weight="400" fill="#d8dadc" textLength="286" lengthAdjust="spacingAndGlyphs">backend, with bounded tool RPCs through the</text>
+<text x="362" y="482.5" font-size="14" font-weight="400" fill="#d8dadc" textLength="40" lengthAdjust="spacingAndGlyphs">parent</text>
+<line x1="0" y1="530" x2="672" y2="530" stroke="#26282b" stroke-width="1"/>
+</svg>
